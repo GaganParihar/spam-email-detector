@@ -1,0 +1,17 @@
+message,label
+"Congratulations you won a free prize",spam
+"Claim your free cash reward now",spam
+"Win a free mobile phone today",spam
+"Limited offer click here now",spam
+"You have won a lottery prize",spam
+"Get free money immediately",spam
+"Meeting scheduled for tomorrow",ham
+"Please send the project report",ham
+"Let's discuss the assignment today",ham
+"Your interview is scheduled tomorrow",ham
+"Please call me when you are free",ham
+"The meeting starts at ten",ham
+"Can you share the notes",ham
+"Your application was received",ham
+"Please check your email",ham
+"Claim your free gift now",spam

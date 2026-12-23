@@ -1,0 +1,22 @@
+In dataset.csv file
+- spam = Unwanted email.
+- ham = Legitimate email.
+
+
+
+HOW TO CHECK 
+
+STEP - 1 -Run:
+    python train.py
+    python predict.py
+
+
+Try this message:
+    Congratulations! You won free money.
+Output:
+    spam
+
+Try this message:
+    Please send me the project report.
+Output:
+    ham
